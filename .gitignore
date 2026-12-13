@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+._*
+__MACOSX/
+
+# 편집기·임시 파일
+*.swp
+Thumbs.db
